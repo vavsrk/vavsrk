@@ -1,16 +1,25 @@
-## Hi there 👋
+🚀 DevOps Engineer | AWS Cloud | Terraform | Kubernetes | Automation
 
-<!--
-**vavsrk/vavsrk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi 👋 I'm Raghava Kumar
 
-Here are some ideas to get you started:
+💻 DevOps Engineer with 4+ years of experience designing, implementing and maintaining Cloud Infrastructure, CI/CD pipelines, and Kubernetes platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I specialize in automation, reliability, scalability, and cloud-native infrastructure.
+
+👨‍💻 About Me
+
+🔧 DevOps Engineer with 4+ years experience
+
+☁️ Strong experience in AWS Cloud
+
+⚙️ Building CI/CD pipelines & GitOps workflows
+
+☸️ Hands-on with Kubernetes cluster management
+
+📊 Monitoring using Prometheus, Grafana
+
+🛠 Infrastructure as Code using Terraform
+
+🐧 Strong Linux administration & troubleshooting
+
+🔍 Experienced in incident management & production support
