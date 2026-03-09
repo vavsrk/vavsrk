@@ -2,9 +2,9 @@
 
 Hi 👋 I'm Raghava Kumar
 
-💻 DevOps Engineer with 4+ years of experience designing, implementing and maintaining Cloud Infrastructure, CI/CD pipelines, and Kubernetes platforms.
+💻 DevOps Engineer with 4+ years of experience designing, implementing and maintaining Cloud Infrastructure, CI/CD pipelines and Kubernetes platforms.
 
-I specialize in automation, reliability, scalability, and cloud-native infrastructure.
+I specialize in automation, reliability, scalability and cloud-native infrastructure.
 
 👨‍💻 About Me
 
@@ -16,7 +16,7 @@ I specialize in automation, reliability, scalability, and cloud-native infrastru
 
 ☸️ Hands-on with Kubernetes cluster management
 
-📊 Monitoring using Prometheus, Grafana
+📊 Monitoring using Prometheus, Grafana, Datadog and ELK stack
 
 🛠 Infrastructure as Code using Terraform
 
